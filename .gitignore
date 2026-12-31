@@ -1,0 +1,23 @@
+.vs/
+.idea/
+.vscode/
+bin/
+obj/
+artifacts/
+*.user
+*.suo
+*.aps
+*.VC.db
+*.VC.opendb
+TestResults/
+
+# Games and BIOS files never go into the repository
+roms/
+*.gb
+*.gbc
+*.nes
+*.sfc
+*.smc
+*.sms
+*.gg
+*.sav

@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Attic.App/Attic.App.csproj" DefaultStartup="true">
+      <BuildDependency Project="src/Attic.Engine.Api/Attic.Engine.Api.vcxproj" />
+      <Platform Project="Any CPU" />
+    </Project>
+    <Project Path="src/Attic.Interop/Attic.Interop.csproj">
+      <Platform Project="Any CPU" />
+    </Project>
+    <Project Path="src/Attic.Engine.Api/Attic.Engine.Api.vcxproj" Id="2f0c6a51-93b7-4e0d-8a4c-51d7e3b90a62" />
+    <Project Path="src/Attic.Engine/Attic.Engine.vcxproj" Id="8c1e4d7a-26f9-4b53-9d10-e7a65c3f2b18" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Attic.Engine.Tests/Attic.Engine.Tests.vcxproj" Id="d64b9f03-5ae2-4c87-b1f6-0e29c8a7d354" />
+  </Folder>
+</Solution>

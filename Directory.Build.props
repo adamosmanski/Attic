@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <AtticRoot>$(MSBuildThisFileDirectory)</AtticRoot>
+    <AtticNativeDir>$(AtticRoot)artifacts\native\x64\</AtticNativeDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(MSBuildProjectExtension)' == '.csproj'">
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+</Project>
